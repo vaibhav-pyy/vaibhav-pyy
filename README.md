@@ -4,47 +4,83 @@
   <img alt="Vaibhav R GitHub Banner" src="dark.svg" width="100%">
 </picture>
 
-# Hi 👋 I'm Vaibhav R
+<h1 align="center">Hi, I'm Vaibhav R 👋</h1>
 
-Third-year AI/ML student at New Horizon College of Engineering, Bengaluru. I work on machine learning, data and LLM apps, and I'm currently learning RAG.
+<p align="center">
+  <b>AI/ML student · Machine Learning · Data · LLM apps</b><br>
+  I build AI projects people can actually use, and I test what happens when the model gets it wrong.
+</p>
 
-**Looking for a 2027 internship in AI/ML, data or software.**
-
----
-
-## 🚀 Projects
-
-### [MindWell](https://github.com/vaibhav-pyy/MindWell)
-A wellbeing companion for college students. Crisis messages are handled by fixed rules before the LLM sees them, and teachers only ever see class-level trends.
-- React, Flask, MySQL and Gemini, with 83 backend tests
-- [`mlops` branch](https://github.com/vaibhav-pyy/MindWell/tree/mlops/mlops): a scikit-learn risk classifier trained on synthetic data, with MLflow tracking, a FastAPI service, Docker and CI
-- Our paper on MindWell was **accepted at ICMCSI 2027** (with Sindhuja R and Shonika K)
-
-### [WANTED LEVEL VI](https://github.com/vaibhav-pyy/wanted-level-vi)
-The platform that ran a live event for Evolve.AI, our college AI club: **131 participants in 33 crews**, all from one laptop. In the final, crews had to talk an LLM character into revealing the next location, then scan a QR code there.
-- Node.js, Express and SQLite, and it works with several LLM providers
-
-### [AI Python Learning Platform](https://github.com/vaibhav-pyy/ai-python-learning-platform)
-A desktop app for practising Python. It gives step-by-step hints instead of full answers. Built with Rishab Kulkarni and Rida Anjum.
-- PyQt5, SQLite and Qwen2.5-Coder
+<p align="center">
+  <a href="https://www.linkedin.com/in/vaibhav-pyy/"><img src="https://img.shields.io/badge/LinkedIn-Vaibhav%20R-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://x.com/Vaibhav_pyy"><img src="https://img.shields.io/badge/X-Vaibhav__pyy-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+</p>
 
 ---
 
-## 🛠 Tools I've used in these
+## 👨‍💻 About me
 
-| Area | Tools |
-|---|---|
-| Languages | Python, JavaScript, SQL |
-| ML and data | scikit-learn, Pandas, NumPy, MLflow |
-| LLMs | Gemini API, Hugging Face Inference |
-| Backend | Flask, FastAPI, Node.js, Express |
-| Frontend | React, PyQt5 |
-| Databases | MySQL, SQLite |
-| DevOps | Docker, GitHub Actions, Git |
+- 🎓 Third-year B.E. in **AI and Machine Learning** at New Horizon College of Engineering, Bengaluru
+- 📄 Paper on MindWell **accepted at ICMCSI 2027** (with Sindhuja R and Shonika K)
+- 👥 Board Member at **Evolve.AI**, our college AI club
+- 📚 Currently learning **RAG**
+- 💼 Looking for a **2027 internship** in AI/ML, data or software
 
 ---
 
-## 📫 Connect with me
+## 🚀 Featured projects
 
-- LinkedIn: https://www.linkedin.com/in/vaibhav-pyy/
-- X: https://x.com/Vaibhav_pyy
+| Project | What it does | Highlights | Stack |
+|---|---|---|---|
+| [**MindWell**](https://github.com/vaibhav-pyy/MindWell) | A wellbeing companion for college students, where fixed rules handle crisis messages before the LLM sees them | 88 backend tests, paper accepted at ICMCSI 2027 | React, Flask, MySQL, Gemini |
+| [**MindWell risk model**](https://github.com/vaibhav-pyy/MindWell/tree/main/mlops) | A second safety check for MindWell's chat that can only add caution. Trained on synthetic data | Experiment tracking, quality gate, drift monitoring, CI | scikit-learn, MLflow, FastAPI, Docker |
+| [**WANTED LEVEL VI**](https://github.com/vaibhav-pyy/wanted-level-vi) | The platform that ran Evolve.AI's live event, including a final where crews had to talk an LLM character into revealing the next location | **131 participants, 33 crews**, all from one laptop | Node.js, Express, SQLite, LLM APIs |
+| [**AI Python Learning Platform**](https://github.com/vaibhav-pyy/ai-python-learning-platform) | A desktop Python tutor that gives step-by-step hints instead of answers | Built with Rishab Kulkarni and Rida Anjum | PyQt5, SQLite, Qwen2.5-Coder |
+
+---
+
+## 🛠️ Tech stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+
+**ML and data**
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white)
+
+**LLMs**
+
+![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
+
+**Backend and databases**
+
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+
+**Frontend and tools**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?style=flat&logo=qt&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+---
+
+## 📈 GitHub activity
+
+<p align="center">
+  <img height="170" src="https://streak-stats.demolab.com/?user=vaibhav-pyy&theme=tokyonight&hide_border=true" alt="GitHub streak">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vaibhav-pyy&theme=tokyonight" alt="Top languages by repo">
+</p>
