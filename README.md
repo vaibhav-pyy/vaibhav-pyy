@@ -33,7 +33,7 @@
 
 | Project | What it does | Highlights | Stack |
 |---|---|---|---|
-| [**MindWell**](https://github.com/vaibhav-pyy/MindWell) | A wellbeing companion for college students, where fixed rules handle crisis messages before the LLM sees them | 88 backend tests, paper accepted at ICMCSI 2027 | React, Flask, MySQL, Gemini |
+| [**MindWell**](https://github.com/vaibhav-pyy/MindWell) | A wellbeing companion for college students, where fixed rules handle crisis messages before the LLM sees them | 115 backend tests, paper accepted at ICMCSI 2027 | React, Flask, MySQL, Gemini |
 | [**MindWell risk model**](https://github.com/vaibhav-pyy/MindWell/tree/main/mlops) | A second safety check for MindWell's chat that can only add caution. Trained on synthetic data | Experiment tracking, quality gate, drift monitoring, CI | scikit-learn, MLflow, FastAPI, Docker |
 | [**WANTED LEVEL VI**](https://github.com/vaibhav-pyy/wanted-level-vi) | The platform that ran Evolve.AI's live event, including a final where crews had to talk an LLM character into revealing the next location | **131 participants, 33 crews**, all from one laptop | Node.js, Express, SQLite, LLM APIs |
 | [**AI Python Learning Platform**](https://github.com/vaibhav-pyy/ai-python-learning-platform) | A desktop Python tutor that gives step-by-step hints instead of answers | Built with Rishab Kulkarni and Rida Anjum | PyQt5, SQLite, Qwen2.5-Coder |
