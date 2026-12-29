@@ -14,6 +14,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/vaibhav-pyy/"><img src="https://img.shields.io/badge/LinkedIn-Vaibhav%20R-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://x.com/Vaibhav_pyy"><img src="https://img.shields.io/badge/X-Vaibhav__pyy-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Avaibhav-pyy+-user%3Avaibhav-pyy&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20author%3Avaibhav-pyy%20-user%3Avaibhav-pyy&style=for-the-badge&label=open%20source%20PRs%20merged&color=8957e5" alt="Open source pull requests merged"></a>
 </p>
 
 ---
